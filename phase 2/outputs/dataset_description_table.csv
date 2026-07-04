@@ -1,0 +1,5 @@
+Dataset name,Total Images,Classes,Use for
+CRC-5000,5000,8,Secondary benchmark
+CRC-VAL-HE-7K,7180,9,Locked external test
+NCT-CRC-HE-100K,100000,9,Train + internal validation
+NCT-CRC-HE-100K-NONORM,100000,9,Bias / robustness audit

@@ -1,0 +1,5 @@
+dataset_name,total_images,num_classes,width,height,channels
+CRC-5000,5000,8,150.0,150.0,3.0
+CRC-VAL-HE-7K,7180,9,224.0,224.0,3.0
+NCT-CRC-HE-100K,100000,9,224.0,224.0,3.0
+NCT-CRC-HE-100K-NONORM,100000,9,224.0,224.0,3.0

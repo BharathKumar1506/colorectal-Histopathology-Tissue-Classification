@@ -1,0 +1,3 @@
+model,input_feature,accuracy,balanced_acc,macro_f1,interpretation
+Logistic Regression,RGB mean,0.5413,0.5253797405721997,0.5001048922611828,MODERATE color signal present
+SVM,Color histogram,0.9235,0.92229115120535,0.9217979061150056,HIGH color bias - color alone classifies very well

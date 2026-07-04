@@ -1,0 +1,2 @@
+model,input_feature,accuracy,balanced_acc,macro_f1,interpretation
+SVM,Color histogram,0.9235,0.92229115120535,0.9217979061150056,HIGH color bias - color alone classifies very well

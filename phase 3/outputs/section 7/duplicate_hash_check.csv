@@ -1,0 +1,4 @@
+val_image,train_image,hamming_distance
+/content/colab_internship/data/NCT-CRC-HE-100K/NORM/NORM-LDRSSAYM.tif,/content/colab_internship/data/NCT-CRC-HE-100K/BACK/BACK-KDRKSEWS.tif,2
+/content/colab_internship/data/NCT-CRC-HE-100K/BACK/BACK-MRYSFLGR.tif,/content/colab_internship/data/NCT-CRC-HE-100K/MUS/MUS-QLGDFMTF.tif,2
+/content/colab_internship/data/NCT-CRC-HE-100K/MUS/MUS-ETIMTMRH.tif,/content/colab_internship/data/NCT-CRC-HE-100K/BACK/BACK-KDRKSEWS.tif,2

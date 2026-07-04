@@ -1,0 +1,7 @@
+Class-to-index: {'ADI': 0, 'BACK': 1, 'DEB': 2, 'LYM': 3, 'MUC': 4, 'MUS': 5, 'NORM': 6, 'STR': 7, 'TUM': 8}
+Train: 80000  Val: 20000  Test: 7180
+Batch image shape: (64, 3, 224, 224)
+Batch label shape: (64,)
+RGB (3-channel): True
+Mean: [0.7405821469748413, 0.532998329929591, 0.7057264637582419]
+Std: [0.16510757526706626, 0.21734183547389838, 0.15736441159583753]

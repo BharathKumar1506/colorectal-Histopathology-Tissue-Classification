@@ -1,0 +1,2 @@
+model,input_feature,accuracy,balanced_acc,macro_f1,interpretation
+Logistic Regression,RGB mean,0.5413,0.5253797405721997,0.5001048922611828,MODERATE color signal present
